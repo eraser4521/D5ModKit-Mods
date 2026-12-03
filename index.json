@@ -1,4 +1,23 @@
 {
  "format": 1,
- "mods": []
+ "mods": [
+  {
+   "uid": "a768b56426a8412899d2d2e14de4f49a",
+   "name": "Formal Adell Mod",
+   "author": "Tec",
+   "version": "1.1",
+   "category": "Outfit",
+   "summary": "a outfit for Adell",
+   "description": "the new Formal Adell",
+   "tags": [],
+   "requires": [],
+   "kit": "1.6.5",
+   "download": "https://github.com/TECYv4N/D5ModKit-Mods/releases/download/Formal-Adell-Mod-v1-1-a768b564-1796261168/Formal-Adell-Mod_v1-1.zip",
+   "size": 2255191,
+   "sha256": "19a624a9cfc1105d295f4c98415f21dc77c72b7aca5f4caa81c494e7ae13c6f2",
+   "updated": "2026-12-02",
+   "github": "TECYv4N",
+   "preview": "previews/a768b56426a8412899d2d2e14de4f49a.png"
+  }
+ ]
 }
