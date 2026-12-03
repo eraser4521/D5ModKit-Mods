@@ -1,4 +1,23 @@
 {
  "format": 1,
- "mods": []
+ "mods": [
+  {
+   "uid": "9e54c0c66a844745a953d86eea2fa723",
+   "name": "Future Usalia",
+   "author": "Tec",
+   "version": "1.4",
+   "category": "Character",
+   "summary": "New character Future Usalia (Disgaea RPG unit 900003)",
+   "description": "future usalia (voice little usalia)",
+   "tags": [],
+   "requires": [],
+   "kit": "1.6.5",
+   "download": "https://github.com/TECYv4N/D5ModKit-Mods/releases/download/Future-Usalia-v1-4-9e54c0c6-1796261256/Future-Usalia_v1-4.zip",
+   "size": 1767534,
+   "sha256": "05e7faf708eb71488a455a98523f68fbe9309e5bf49833e82ea669fffd48fdae",
+   "updated": "2026-12-02",
+   "github": "TECYv4N",
+   "preview": "previews/9e54c0c66a844745a953d86eea2fa723.png"
+  }
+ ]
 }
