@@ -1,4 +1,22 @@
 {
  "format": 1,
- "mods": []
+ "mods": [
+  {
+   "uid": "b731ce2b2ebf436e8158e2e4596263f0",
+   "name": "DRPG Outfits Adell",
+   "author": "D5 Mod Kit",
+   "version": "1.0",
+   "category": "Character",
+   "summary": "Adell gets outfits from Disgaea RPG: Santa, Calamity, Summoner, Transcendent.",
+   "description": "",
+   "tags": [],
+   "requires": [],
+   "kit": "1.5.9",
+   "download": "https://github.com/laharl3265-lgtm/D5ModKit-Mods/releases/download/DRPG-Outfits-Adell-v1-0-b731ce2b-1798486765/DRPG-Outfits-Adell_v1-0.zip",
+   "size": 7139218,
+   "sha256": "74d6a5e55e465e50b5258507b027c2858d0eec84d46565c6385dbf4588a46547",
+   "updated": "2026-12-28",
+   "github": "laharl3265-lgtm"
+  }
+ ]
 }
